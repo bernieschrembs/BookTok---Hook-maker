@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35940165/README.md)
 # booktok-hook-maker
 
 I write horror and thriller fiction, and I needed a simple way to turn a short clip into a vertical teaser with a hook on the first frame. I built this script with help from Grok Bot.
